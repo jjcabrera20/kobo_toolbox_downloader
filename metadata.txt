@@ -1,0 +1,6 @@
+[general]
+name=KoBoToolbox Downloader
+qgisMinimumVersion=3.0
+description=Download and visualize data from KoBoToolbox forms directly in QGIS
+version=1.0.0
+author=Jorge Cabrera
