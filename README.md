@@ -4,7 +4,7 @@ This is a QGIS 3.4 plugin, only tested with UNHCR KoboToolbox server.
 
 Short video of how to use it 
 
-<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7367032823758614528?collapsed=1" height="541" width="504" frameborder="0" allowfullscreen="" title="Publicación integrada"></iframe>
+https://myportfolio-nwe2.onrender.com/2025/8/23/how-i-made-my-qgis-plugin-shine-with-images/
 
 In humanitarian work, data is everywhere — surveys, assessments, reports. But raw numbers alone rarely tell the full story.
 
