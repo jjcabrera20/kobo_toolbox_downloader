@@ -226,8 +226,8 @@ class KoBoToolboxDialog(QDialog):
                         original_field_name = field_name
 
                         # Handle duplicate field names
-                        while field_name in field_mapping.values():
-                            field_name = f"{{original_field_name[:8]}}{{counter:02d}}"
+                        while field_name in field_mapping.keys():
+                            field_name = f"{original_field_name[:8]}{counter:02d}"
                             counter += 1
 
                         field_mapping[field_name] = key  # Map short name to original
